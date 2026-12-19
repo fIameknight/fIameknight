@@ -1,1 +1,19 @@
-hey its me its waxityㅤ![Github Views](https://views.igorkowalczyk.dev/api/badge/fIameknight?label=pranked+!&labelColor=ffffff&color=631b8a) 
+  <div align="center">
+
+<img width="735" height="215" alt="1000084078" src="https://github.com/user-attachments/assets/b63bba83-1de4-482d-af24-9ddccec37ec3" />
+
+</p>
+
+![Github Views](https://views.igorkowalczyk.dev/api/badge/fIameknight?label=pranked+!&labelColor=ffffff&color=631b8a) 
+
+</p>
+
+<img width="2560" height="1440" alt="1000084077" src="https://github.com/user-attachments/assets/59817427-8a38-46a1-91bc-c745a79f5785" />
+
+</p>
+
+all wip sadly
+
+</p>
+
+<img width="735" height="215" alt="1000084079" src="https://github.com/user-attachments/assets/c0780764-7e61-4e6c-aa46-c17632592e5a" />
