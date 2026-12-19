@@ -1,1 +1,1 @@
-hey its me its waxityㅤ![Github Views](https://views.igorkowalczyk.dev/api/badge/fIameknight?label=antagonist&labelColor=ffffff&color=631b8a) 
+hey its me its waxityㅤ![Github Views](https://views.igorkowalczyk.dev/api/badge/fIameknight?label=pranked+!&labelColor=ffffff&color=631b8a) 
