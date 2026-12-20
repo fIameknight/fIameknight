@@ -16,6 +16,8 @@ all wip sadly
 
 [pokemon nomine](https://github.com/pt-pokemon) mimikyu <3
 
+[friendship nomine](https://github.com/pt-friendships) me & [kyle](https://github.com/pupfies) !
+
 </p>
 
 <img width="735" height="215" alt="1000084079" src="https://github.com/user-attachments/assets/c0780764-7e61-4e6c-aa46-c17632592e5a" />
