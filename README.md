@@ -18,6 +18,8 @@ all wip sadly
 
 [friendship nomine](https://github.com/pt-friendships) me & [kyle](https://github.com/pupfies) !
 
+[ship nomine](https://github.com/ship-town) clownzy !
+
 </p>
 
 <img width="735" height="215" alt="1000084079" src="https://github.com/user-attachments/assets/c0780764-7e61-4e6c-aa46-c17632592e5a" />
