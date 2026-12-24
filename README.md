@@ -22,4 +22,9 @@ all wip sadly
 
 </p>
 
+<img width="900" height="1303" alt="1000085036" src="https://github.com/user-attachments/assets/4de87ab3-be1a-44ae-8275-25fdd00856f6" />
+drawn by me ^^ !!
+
+</p>
+
 <img width="735" height="215" alt="1000084079" src="https://github.com/user-attachments/assets/c0780764-7e61-4e6c-aa46-c17632592e5a" />
