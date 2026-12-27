@@ -23,7 +23,7 @@ all wip sadly
 </p>
 
 <img width="900" height="1303" alt="1000085036" src="https://github.com/user-attachments/assets/4de87ab3-be1a-44ae-8275-25fdd00856f6" />
-drawn by me ^^ !!
+drawn by me ^^ !! (ts looks so similar to someone elses art im so sorry and no I did not trace nor copied)
 
 </p>
 
