@@ -11,7 +11,7 @@
 <img width="1440" height="2560" alt="1000086231" src="https://github.com/user-attachments/assets/bf0b0f98-b35f-45e7-8278-e4b2749d0dfb" />
     </td>
  <td>
-art gifted by my dearest oomf ilysm ♥︎(^દ^ ) <img width="50" height="50" alt="1000084081" src="https://github.com/user-attachments/assets/800c3dd1-6c7e-45c9-915a-45893fee84a3" />
+art gifted by my dearest oomf ilysm <img width="15" height="15" alt="1000084081" src="https://github.com/user-attachments/assets/800c3dd1-6c7e-45c9-915a-45893fee84a3" />(^દ^ ) 
    
    </td>
   </tr>
@@ -26,6 +26,8 @@ art gifted by my dearest oomf ilysm ♥︎(^દ^ ) <img width="50" height="50" a
 
    [𝐊aru ♡](https://github.com/promiseduo)  ,  [𝐂assie ♡](https://github.com/thegloriouspie)  ,  [𝐋ex ♡](https://github.com/blu3petals)  ,  [𝐁un ♡](https://github.com/killerbunnies)  ,  [𝐖hisks ♡](https://github.com/whiskersdream)  ,  [𝐒orrow ♡](https://github.com/sorrowfulpredict)  ,  [𝐇iro ♡](https://github.com/batzuzi)  ,  [𝐓homas ♡](https://github.com/6-bloodhound-6)  ,  [𝐋ee ♡](https://github.com/0lele0lala)  ,  [𝐓atsuya ♡](https://github.com/tatsuya-suou)  ,  [𝐓ia ♡](https://github.com/dol9hinn)  ,  [𝐀ven ♡](https://github.com/avenueq)  ,  [𝐊yle ♡](https://github.com/desiredlife)  ,  [𝐀xel ♡](https://github.com/decayingcorpses)  ,  [𝐒ummer ♡](https://github.com/ccatzzlvyuo)
    </details>
+
+   </p>
 
 <img width="150" height="20" alt="1000084904" src="https://github.com/user-attachments/assets/508a289f-f95d-439a-a032-79f751d1eb60" />
 <img width="150" height="20" alt="1000084905" src="https://github.com/user-attachments/assets/11ab8749-a811-4a81-92c7-98682f8e463b" />
