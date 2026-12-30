@@ -1,30 +1,34 @@
   <div align="center">
 
-<img width="735" height="215" alt="1000084078" src="https://github.com/user-attachments/assets/b63bba83-1de4-482d-af24-9ddccec37ec3" />
+<img width="736" height="414" alt="1000086229" src="https://github.com/user-attachments/assets/15439d75-dc3c-47a3-97b6-b59b10d246e5" />
 
+![Github Views](https://views.igorkowalczyk.dev/api/badge/fIameknight?label=pranked+!&labelColor=ffffff&color=631b8a)
+
+
+<table>
+  <tr>
+    <td>
+<img width="1440" height="2560" alt="1000086231" src="https://github.com/user-attachments/assets/bf0b0f98-b35f-45e7-8278-e4b2749d0dfb" />
+    </td>
+ <td>
+art gifted by my dearest oomf ilysm ♥︎(^દ^ ) <img width="50" height="50" alt="1000084081" src="https://github.com/user-attachments/assets/800c3dd1-6c7e-45c9-915a-45893fee84a3" />
+   
+   </td>
+  </tr>
+</table>
 </p>
 
-![Github Views](https://views.igorkowalczyk.dev/api/badge/fIameknight?label=pranked+!&labelColor=ffffff&color=631b8a) 
+<img width="285" height="120" alt="1000084912" src="https://github.com/user-attachments/assets/8bfa9c37-8f2b-4112-a9d2-7d7e83bc508f" />
 
 </p>
+<details>
+     <summary> 𝐜ool 𝐟riends ♡ </summary>
 
-<img width="2560" height="1440" alt="1000084077" src="https://github.com/user-attachments/assets/59817427-8a38-46a1-91bc-c745a79f5785" />
+   [𝐊aru ♡](https://github.com/promiseduo)  ,  [𝐂assie ♡](https://github.com/thegloriouspie)  ,  [𝐋ex ♡](https://github.com/blu3petals)  ,  [𝐁un ♡](https://github.com/killerbunnies)  ,  [𝐖hisks ♡](https://github.com/whiskersdream)  ,  [𝐒orrow ♡](https://github.com/sorrowfulpredict)  ,  [𝐇iro ♡](https://github.com/batzuzi)  ,  [𝐓homas ♡](https://github.com/6-bloodhound-6)  ,  [𝐋ee ♡](https://github.com/0lele0lala)  ,  [𝐓atsuya ♡](https://github.com/tatsuya-suou)  ,  [𝐓ia ♡](https://github.com/dol9hinn)  ,  [𝐀ven ♡](https://github.com/avenueq)  ,  [𝐊yle ♡](https://github.com/desiredlife)  ,  [𝐀xel ♡](https://github.com/decayingcorpses)  ,  [𝐒ummer ♡](https://github.com/ccatzzlvyuo)
+   </details>
 
-</p>
-
-all wip sadly
-
-[pokemon nomine](https://github.com/pt-pokemon) mimikyu <3
-
-[friendship nomine](https://github.com/pt-friendships) me & [kyle](https://github.com/pupfies) !
-
-[ship nomine](https://github.com/ship-town) clownzy !
-
-</p>
-
-<img width="900" height="1303" alt="1000085036" src="https://github.com/user-attachments/assets/4de87ab3-be1a-44ae-8275-25fdd00856f6" />
-drawn by me ^^ !! (ts looks so similar to someone elses art im so sorry and no I did not trace nor copied)
-
-</p>
-
-<img width="735" height="215" alt="1000084079" src="https://github.com/user-attachments/assets/c0780764-7e61-4e6c-aa46-c17632592e5a" />
+<img width="150" height="20" alt="1000084904" src="https://github.com/user-attachments/assets/508a289f-f95d-439a-a032-79f751d1eb60" />
+<img width="150" height="20" alt="1000084905" src="https://github.com/user-attachments/assets/11ab8749-a811-4a81-92c7-98682f8e463b" />
+<img width="150" height="20" alt="1000084903" src="https://github.com/user-attachments/assets/379e64c2-6bdc-4a75-85a4-e184995f78e5" />
+   
+<img width="736" height="414" alt="1000086230" src="https://github.com/user-attachments/assets/f4107caf-0577-4989-8f3a-516ad37820ff" />
