@@ -33,6 +33,18 @@ art gifted by my dearest oomf ilysm <img width="15" height="15" alt="1000084081"
 
 </p>
 
+<details>
+<summary> 𝐩t 𝐭itle ♡ </summary>
+
+[pokemon nomine](https://github.com/pt-pokemon) mimikyu <3
+
+[friendship nomine](https://github.com/pt-friendships) me & [kyle](https://github.com/pupfies) !
+
+[ship nomine](https://github.com/ship-town) clownzy !
+</details>
+
+</p>
+
 <img width="150" height="20" alt="1000084904" src="https://github.com/user-attachments/assets/508a289f-f95d-439a-a032-79f751d1eb60" />
 <img width="150" height="20" alt="1000084905" src="https://github.com/user-attachments/assets/11ab8749-a811-4a81-92c7-98682f8e463b" />
 <img width="150" height="20" alt="1000084903" src="https://github.com/user-attachments/assets/379e64c2-6bdc-4a75-85a4-e184995f78e5" />
